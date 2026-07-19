@@ -1,0 +1,6 @@
+{
+  "name": "Khauf AI",
+  "description": "AI long-form Urdu/Hindi horror video and screenplay generator with 3D animation, timeline editor, real-time scary sound synth, and MP4 exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
